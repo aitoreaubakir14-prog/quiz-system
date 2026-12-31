@@ -6,3 +6,6 @@ class Question:
 
     def __str__(self):
         return f"{self._text} ({self._points} ұпай)"
+
+    def check(self, answer):
+        return self._points if answer == self._answer else 0
