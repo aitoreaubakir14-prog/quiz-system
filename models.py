@@ -1,5 +1,7 @@
 class Question:
     def __init__(self, text, answer, points):
+        if not text:
+            raise ValueError("text бос")
         self._text = text
         self._answer = answer
         self._points = points
