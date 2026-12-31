@@ -1,4 +1,5 @@
 class Question:
+    """Сұрақ класы."""
     def __init__(self, text, answer, points):
         if not text:
             raise ValueError("text бос")
